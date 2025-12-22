@@ -108,7 +108,7 @@ def main():
 
         embeddings = vectorise_clinical_concepts(
             args.concepts_file,
-            os.path.dirname(args.concepts_file),
+            args.embeddings_file,
             batch_size=32
         )
 
